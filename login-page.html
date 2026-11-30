@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Thrive on Campus</title>
+        <link rel="stylesheet" href="style5.css">
+        <script src="loginscript.js" defer></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body>
+        <header>
+            <a class="site-title" href="index.html">Thrive on Campus</a>
+            <nav>
+                <ul style="display: flex; list-style-type: none; padding: 0; margin: 0; gap: 20px;">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about-page.html">About</a></li>
+                    <li><a href="calendar-page.html">Calendar</a></li>
+                    <li><a href="resources-page.html">Resources</a></li>
+                    <li><a href="login-page.html">Login</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="login-layout">
+            <div class="account-forms">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <h2>Welcome back</h2>
+                        <p>Log in to your USC account</p>
+                        <label for="username">Username or Email</label>
+                        <input type="text" id="username" placeholder="uscid@email.sc.edu" required autocomplete="username">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••" required autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn-submit">Log In</button>
+                    <p id="loginMessage" role="status"></p>
+                </form>
+                <img src="image26.jpg">
+                <form id="signupForm">
+                    <div class="form-group" id="sign-up">
+                        <h2>Not a USC student?</h2>
+                        <p>Sign up to receive updated information and new Columbia events</p>
+                        <label for="username">Enter your email</label>
+                        <input type="text" id="username" placeholder="johndoe@gmail.com" required autocomplete="username">
+                    </div>
+                    <button type="submit" class="btn-submit">Sign Up</button>
+                    <p id="signupMessage" role="status"></p>
+                </form>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-content">
+                <h2><a class="footer-brand" href="index.html">Thrive on Campus</a></h2>
+                <div class="footer-links">
+                    <h3>Links to USC sites</h3>
+                    <ul style="list-style-type: none; padding: 0; margin: 0; gap: 30px;">
+                        <li><a href="https://sc.edu/about/offices_and_divisions/student_success_center/">USC Student Success Center</a></li>
+                        <li><a href="https://sc.edu/about/offices_and_divisions/career_center/">USC Career Center</a></li>
+                        <li><a href="https://sc.edu/about/offices_and_divisions/student-health-well-being/">Health and Wellness Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Follow us on social media</h3>
+                    <ul style="list-style-type: none; padding: 0; margin: 0; gap: 30px;">
+                        <li><a href="https://www.instagram.com/">Instagram</a></li>
+                        <li><a href="https://www.twitter.com/">Twitter</a></li>
+                        <li><a href="https://www.facebook.com/">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
+    
